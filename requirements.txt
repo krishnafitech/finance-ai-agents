@@ -1,0 +1,5 @@
+pandas
+numpy
+scikit-learn
+# optional, only for the LLM writing step
+anthropic
