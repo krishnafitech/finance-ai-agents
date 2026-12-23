@@ -2,8 +2,6 @@
 
 Small, readable AI agents for finance work in Workday Financials, Workday Adaptive Planning and similar ERP and EPM systems. Each agent solves one month-end or planning problem and runs on synthetic data, so you can try it in a minute.
 
-By Krishna Singh, Solution Architect in ERP, EPM and FP&A.
-
 ## The design rule
 
 Finance numbers must be right. So every agent here follows one rule:
