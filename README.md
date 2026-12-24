@@ -67,4 +67,4 @@ agents/<nn>_<name>/agent.py one agent per folder
 
 ## License
 
-MIT
+MIT. Copyright (c) 2026 Krishna Singh. You may use, change and share this code if you keep the copyright notice. See [LICENSE](LICENSE).
