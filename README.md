@@ -60,10 +60,10 @@ agents/<nn>_<name>/agent.py one agent per folder
 
 ## Related
 
-- [adaptive-planning-toolkit](https://github.com/krishnafitech/adaptive-planning-toolkit)
-- [workday-integration-patterns](https://github.com/krishnafitech/workday-integration-patterns)
-- [finance-data-architecture](https://github.com/krishnafitech/finance-data-architecture)
+- adaptive-planning-toolkit
+- workday-integration-patterns
+- finance-data-architecture
 
 ## License
 
-MIT. Copyright (c) 2026 krishnafitech. You may use, change and share this code if you keep the copyright notice. See [LICENSE](LICENSE).
+MIT. Copyright (c) 2026. You may use, change and share this code if you keep the copyright notice. See [LICENSE](LICENSE).
